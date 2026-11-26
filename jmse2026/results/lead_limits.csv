@@ -1,0 +1,19 @@
+level,key,method,Surge,Sway,Heave,Roll,Pitch,Yaw,Mean
+0.3,ACF_common,ACF,3.0,2.0,1.5,3.0,1.5,2.0,2.0
+0.3,DMD_common,Hankel-DMD,15.0,10.5,9.0,17.0,8.0,9.0,10.5
+0.3,TimeCNN,TimeCNN,17.0,10.0,8.0,18.5,7.0,6.0,9.0
+0.3,CausalModernTCN,Causal ModernTCN,19.0,12.0,10.0,20.5,8.5,8.0,11.0
+0.3,BiLSTM,Bi-LSTM,21.5,13.5,11.5,24.0,10.5,11.0,13.0
+0.3,Transformer,Patch Transformer,16.0,9.5,8.0,18.5,7.0,6.5,9.0
+0.3,ACF_extended,"ACF, long history",10.5,5.0,4.0,11.5,5.0,5.0,6.0
+0.3,DMD_extended,"Hankel-DMD, long history",17.0,12.0,11.0,20.5,10.5,10.5,12.0
+0.3,lowest,Lowest error of the eight,21.5,13.5,11.5,24.0,10.5,11.0,13.0
+0.5,ACF_common,ACF,6.0,3.5,3.0,5.5,3.0,3.5,4.0
+0.5,DMD_common,Hankel-DMD,23.0,15.0,12.5,27.0,11.0,13.0,14.0
+0.5,TimeCNN,TimeCNN,>32,16.5,12.5,>32,11.0,13.5,16.5
+0.5,CausalModernTCN,Causal ModernTCN,>32,18.5,14.0,>32,12.5,16.0,18.0
+0.5,BiLSTM,Bi-LSTM,>32,20.0,16.0,>32,14.0,18.5,20.0
+0.5,Transformer,Patch Transformer,>32,15.5,11.5,>32,10.5,13.5,15.5
+0.5,ACF_extended,"ACF, long history",22.0,10.5,8.5,24.5,7.0,9.5,11.0
+0.5,DMD_extended,"Hankel-DMD, long history",27.5,16.5,14.0,>32,13.0,15.5,16.5
+0.5,lowest,Lowest error of the eight,>32,20.0,16.0,>32,14.0,18.5,20.0

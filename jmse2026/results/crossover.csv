@@ -1,0 +1,17 @@
+statistical,network,Mean,Surge,Sway,Heave,Roll,Pitch,Yaw
+ACF_common,TimeCNN,1.0,1.0,1.0,0.5,1.0,0.5,1.0
+ACF_common,CausalModernTCN,1.0,1.0,1.0,0.5,1.5,0.5,1.5
+ACF_common,BiLSTM,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+ACF_common,Transformer,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+DMD_common,TimeCNN,12.5,13.0,12.0,11.5,16.0,11.5,12.5
+DMD_common,CausalModernTCN,9.0,10.0,8.0,5.5,14.0,5.0,10.0
+DMD_common,BiLSTM,3.5,4.0,3.0,2.5,6.5,2.5,5.5
+DMD_common,Transformer,13.0,14.0,13.5,13.5,16.0,11.5,12.0
+ACF_extended,TimeCNN,2.0,3.0,2.0,2.0,3.5,1.5,3.0
+ACF_extended,CausalModernTCN,2.5,3.5,2.0,1.5,4.5,1.5,3.0
+ACF_extended,BiLSTM,1.0,1.5,1.0,1.0,1.5,1.0,1.0
+ACF_extended,Transformer,1.5,2.0,1.5,1.5,3.0,1.0,2.0
+DMD_extended,TimeCNN,17.0,17.5,16.0,15.5,30.0,17.0,17.0
+DMD_extended,CausalModernTCN,15.0,15.0,12.5,14.0,20.5,15.5,14.5
+DMD_extended,BiLSTM,9.5,8.0,9.0,7.5,17.0,11.0,10.0
+DMD_extended,Transformer,17.5,18.5,18.0,16.5,30.0,17.5,17.5
